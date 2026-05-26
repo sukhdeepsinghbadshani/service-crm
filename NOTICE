@@ -1,0 +1,7 @@
+This project is based on nadeocfg/service-crm:
+https://github.com/nadeocfg/service-crm
+
+The upstream project is licensed under GNU GPL v3.0. This local version keeps
+that license and records modifications in this repository's Git history.
+
+Local maintainer: Sukhdeep Singh Badshani

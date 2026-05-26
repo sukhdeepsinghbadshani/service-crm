@@ -1,0 +1,40 @@
+{
+  "name": "service-crm",
+  "version": "1.0.0",
+  "description": "Service CRM for managing customers, orders, payments, and field work",
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+    "server": "concurrently \"npm run back\" \"npm run bot\"",
+    "back": "ts-node-esm ./backend/server.ts",
+    "client": "npm start --prefix ./frontend",
+    "build:client": "npm run build --prefix ./frontend",
+    "bot": "node ./tg-bot/index.js",
+    "start:dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "author": "Sukhdeep Singh Badshani",
+  "license": "GPL-3.0-only",
+  "dependencies": {
+    "@types/crypto-js": "^4.0.1",
+    "@types/express": "^4.17.11",
+    "@types/jsonwebtoken": "^8.5.1",
+    "@types/node": "^15.6.0",
+    "@types/pg": "^8.6.0",
+    "@types/pg-format": "^1.0.2",
+    "axios": "^0.27.2",
+    "colors": "^1.4.0",
+    "concurrently": "^6.1.0",
+    "crypto-js": "^4.0.0",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+    "jsonwebtoken": "^8.5.1",
+    "moment": "^2.29.3",
+    "node-telegram-bot-api": "^0.57.0",
+    "nodemon": "^2.0.7",
+    "pg": "^8.6.0",
+    "pg-format": "^1.0.4",
+    "sequelize": "^6.6.2",
+    "ts-node": "^10.0.0",
+    "typescript": "^4.2.4"
+  }
+}
